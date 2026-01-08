@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Book Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>📚 Online Book Store</h1>
+    <p>Discover and purchase your favorite story books!</p>
+</header>
+
+<section class="book-container">
+
+    <!-- Book 1 -->
+    <div class="book">
+        <img src="book 1.jpg" alt="The Alchemist">
+        <h3>The Alchemist</h3>
+        <p>Author: Paulo Coelho</p>
+        <p class="price">₹299</p>
+        <button class="add-btn" data-name="The Alchemist" data-price="299">Add to Cart</button>
+    </div>
+
+    <!-- Book 2 -->
+    <div class="book">
+        <img src="book 2.jpg" alt="Atomic Habits">
+        <h3>Atomic Habits</h3>
+        <p>Author: James Clear</p>
+        <p class="price">₹399</p>
+        <button class="add-btn" data-name="Atomic Habits" data-price="399">Add to Cart</button>
+    </div>
+
+    <!-- Book 3 -->
+    <div class="book">
+        <img src="book 3.jpg" alt="Rich Dad Poor Dad">
+        <h3>Rich Dad Poor Dad</h3>
+        <p>Author: Robert Kiyosaki</p>
+        <p class="price">₹350</p>
+        <button class="add-btn" data-name="Rich Dad Poor Dad" data-price="350">Add to Cart</button>
+    </div>
+
+    <!-- Book 4 -->
+    <div class="book">
+        <img src="book 4.jpg" alt="Think and Grow Rich">
+        <h3>Think and Grow Rich</h3>
+        <p>Author: Napoleon Hill</p>
+        <p class="price">₹280</p>
+        <button class="add-btn" data-name="Think and Grow Rich" data-price="280">Add to Cart</button>
+    </div>
+
+    <!-- Book 5 -->
+    <div class="book">
+        <img src="book 5.jpg" alt="Wings of Fire">
+        <h3>Wings of Fire</h3>
+        <p>Author: A.P.J Abdul Kalam</p>
+        <p class="price">₹320</p>
+        <button class="add-btn" data-name="Wings of Fire" data-price="320">Add to Cart</button>
+    </div>
+
+    <!-- Book 6 -->
+    <div class="book">
+        <img src="book 6.jpg" alt="Harry Potter">
+        <h3>Harry Potter and the Sorcerer's Stone</h3>
+        <p>Author: J.K. Rowling</p>
+        <p class="price">₹450</p>
+        <button class="add-btn" data-name="Harry Potter" data-price="450">Add to Cart</button>
+    </div>
+
+    <!-- Book 7 -->
+    <div class="book">
+        <img src="book 7.jpg" alt="The Little Prince">
+        <h3>The Little Prince</h3>
+        <p>Author: Antoine de Saint-Exupéry</p>
+        <p class="price">₹250</p>
+        <button class="add-btn" data-name="The Little Prince" data-price="250">Add to Cart</button>
+    </div>
+
+</section>
+
+<section class="cart">
+    <h2>🛒 Shopping Cart</h2>
+    <ul id="cart-items"></ul>
+    <h3>Total: ₹<span id="total">0</span></h3>
+</section>
+
+<footer>
+    <p>© 2026 Online Book Store</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
